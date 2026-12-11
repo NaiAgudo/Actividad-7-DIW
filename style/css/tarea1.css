@@ -1,29 +1,29 @@
-body {
-    height: 100vh;
-    margin: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+body { /* Selecciona body */ 
+    height: 100vh; /* altura del elemento */ 
+    margin: 0; /* margen exterior (separación respecto a otros elementos) */ 
+    display: flex; /* activa Flexbox para distribuir los hijos */ 
+    justify-content: center; /* distribuye el espacio en el eje principal de Flexbox o eje horizontal de Grid */ 
+    align-items: center; /* alinea los hijos en el eje transversal de Flexbox o vertical de Grid */ 
 }
 
-.contenedor {
-    display: grid;
-    grid-template-columns: repeat(3, 100px);
-    grid-template-rows: repeat(3, 100px);
-    grid-column-gap: 15px;
-    grid-row-gap: 15px;
+.contenedor { /* Selecciona .contenedor */ 
+    display: grid; /* activa Grid para distribuir los hijos en filas y columnas */ 
+    grid-template-columns: repeat(3, 100px); /* repite el patrón de columnas indicado; fr reparte espacio disponible */ 
+    grid-template-rows: repeat(3, 100px); /* define número y altura de las filas */ 
+    grid-column-gap: 15px; /* separación entre columnas del Grid */ 
+    grid-row-gap: 15px; /* separación entre filas del Grid */ 
 }
 
-.item {
-    background-color: blue;
-    color: white;
-    font-size: 24px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 12px;
+.item { /* Selecciona .item */ 
+    background-color: blue; /* color de fondo */ 
+    color: white; /* color del texto e iconos que heredan el color */ 
+    font-size: 24px; /* tamaño del texto */ 
+    display: flex; /* activa Flexbox para distribuir los hijos */ 
+    justify-content: center; /* distribuye el espacio en el eje principal de Flexbox o eje horizontal de Grid */ 
+    align-items: center; /* alinea los hijos en el eje transversal de Flexbox o vertical de Grid */ 
+    border-radius: 12px; /* redondea las esquinas */ 
 }
 
-.item:active {
-    visibility: hidden;
+.item:active { /* Selecciona .item:active — mientras se activa o pulsa */ 
+    visibility: hidden; /* oculta el elemento pero conserva su espacio */ 
 }

@@ -1,150 +1,150 @@
-* {
-    margin: 0;
-    padding: 0;
+* { /* selector universal: afecta a todos los elementos */ 
+    margin: 0; /* margen exterior (separación respecto a otros elementos) */ 
+    padding: 0; /* relleno interior (separación entre contenido y borde) */ 
 }
 
-body {
-    font-family: 'Berkshire Swash', cursive;
-    background-image: url('../img/fondo_exotic_christmas.jpg');
-    background-size: cover;
-    background-attachment: fixed;
+body { /* Selecciona body */
+    font-family: 'Berkshire Swash', cursive; /* familia tipográfica y fuentes alternativas */ 
+    background-image: url('../img/fondo_exotic_christmas.jpg'); /* imagen de fondo (ruta relativa al CSS) */ 
+    background-size: cover; /* cubre el área de fondo sin deformar la imagen, con posible recorte */ 
+    background-attachment: fixed; /* controla si el fondo se desplaza con la página */ 
 }
 
-header {
-    background-color: #7B2C08;
-    color: #F8BD3D;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px 40px;
+header { /* Selecciona header */ 
+    background-color: #7B2C08; /* color de fondo */ 
+    color: #F8BD3D; /* color del texto e iconos que heredan el color */ 
+    display: flex; /* activa Flexbox para distribuir los hijos */ 
+    justify-content: space-between; /* reparte espacio entre hijos, sin espacio extra en los extremos */ 
+    align-items: center; /* alinea los hijos en el eje transversal de Flexbox o vertical de Grid */ 
+    padding: 15px 40px; /* relleno interior (separación entre contenido y borde) */ 
 }
 
-header img {
-    width: 130px;
-    height: 130px;
-    object-fit: contain;
+header img { /* Selecciona header img */ 
+    width: 130px; /* ancho del elemento */ 
+    height: 130px; /* altura del elemento */ 
+    object-fit: contain; /* muestra la imagen completa sin deformarla */ 
 }
 
-header h2 {
-    font-size: 22px;
+header h2 { /* Selecciona header h2 */ 
+    font-size: 22px; /* tamaño del texto */ 
 }
 
-.contenedor_buscador {
-    display: flex;
-    background-color: #ffffff;
-    border-radius: 20px;
-    padding: 2px 4px 2px 12px;
+.contenedor_buscador { /* Selecciona .contenedor_buscador */ 
+    display: flex; /* activa Flexbox para distribuir los hijos */ 
+    background-color: #ffffff; /* color de fondo */ 
+    border-radius: 20px; /* redondea las esquinas */ 
+    padding: 2px 4px 2px 12px; /* relleno interior (separación entre contenido y borde) */ 
 }
 
-input[type="text"] {
-    width: 300px;
-    border: none;
-    padding: 8px 12px;
-    color: #7B2C08;
-    font-family: 'Berkshire Swash', cursive;
-    border-radius: 20px;
+input[type="text"] { /* Selecciona input[type="text"] — filtra por atributo */ 
+    width: 300px; /* ancho del elemento */ 
+    border: none; /* grosor, estilo y color del borde */ 
+    padding: 8px 12px; /* relleno interior (separación entre contenido y borde) */ 
+    color: #7B2C08; /* color del texto e iconos que heredan el color */ 
+    font-family: 'Berkshire Swash', cursive; /* familia tipográfica y fuentes alternativas */ 
+    border-radius: 20px; /* redondea las esquinas */ 
 }
 
-input[type="text"]:focus {
-    background-color: #F8BD3D;
+input[type="text"]:focus { /* Selecciona input[type="text"]:focus — cuando recibe el foco, filtra por atributo */ 
+    background-color: #F8BD3D; /* color de fondo */ 
 }
 
-.contenedor_buscador button {
-    background-color: #F8BD3D;
-    border: none;
-    color: #7B2C08;
-    padding: 8px 14px;
-    display: flex;
-    align-items: center;
-    border-radius: 20px;
+.contenedor_buscador button { /* Selecciona .contenedor_buscador button */ 
+    background-color: #F8BD3D; /* color de fondo */ 
+    border: none; /* grosor, estilo y color del borde */ 
+    color: #7B2C08; /* color del texto e iconos que heredan el color */ 
+    padding: 8px 14px; /* relleno interior (separación entre contenido y borde) */ 
+    display: flex; /* activa Flexbox para distribuir los hijos */ 
+    align-items: center; /* alinea los hijos en el eje transversal de Flexbox o vertical de Grid */ 
+    border-radius: 20px; /* redondea las esquinas */ 
 }
 
-nav {
-    background-color: #F8BD3D;
-    display: flex;
-    justify-content: space-around;
-    padding: 12px;
+nav { /* Selecciona nav */ 
+    background-color: #F8BD3D; /* color de fondo */ 
+    display: flex; /* activa Flexbox para distribuir los hijos */ 
+    justify-content: space-around; /* reparte espacio alrededor de cada hijo */ 
+    padding: 12px; /* relleno interior (separación entre contenido y borde) */ 
 }
 
-nav a {
-    color: #7B2C08;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 18px;
+nav a { /* Selecciona nav a */ 
+    color: #7B2C08; /* color del texto e iconos que heredan el color */ 
+    text-decoration: none; /* elimina la decoración del texto */ 
+    font-weight: bold; /* pone la letra en negrita */ 
+    font-size: 18px; /* tamaño del texto */ 
 }
 
-nav a:hover {
-    text-decoration: underline;
+nav a:hover { /* Selecciona nav a:hover — al pasar el ratón */ 
+    text-decoration: underline; /* subraya el texto */ 
 }
 
-main > h2 {
-    background-color: #7B2C08;
-    color: #F8BD3D;
-    text-align: center;
-    padding: 12px;
-    margin: 0;
-    font-size: 20px;
+main > h2 { /* Selecciona main > h2 — hijos directos */ 
+    background-color: #7B2C08; /* color de fondo */ 
+    color: #F8BD3D; /* color del texto e iconos que heredan el color */ 
+    text-align: center; /* alineación horizontal del texto y contenido en línea */ 
+    padding: 12px; /* relleno interior (separación entre contenido y borde) */ 
+    margin: 0; /* margen exterior (separación respecto a otros elementos) */ 
+    font-size: 20px; /* tamaño del texto */ 
 }
 
-.contenedor_galeria {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 30px;
-    padding: 25px 40px 40px 40px;
-    max-width: 1400px;
-    margin: 0 auto;
+.contenedor_galeria { /* Selecciona .contenedor_galeria */ 
+    display: grid; /* activa Grid para distribuir los hijos en filas y columnas */ 
+    grid-template-columns: repeat(4, 1fr); /* repite el patrón de columnas indicado; fr reparte espacio disponible */ 
+    gap: 30px; /* separación entre filas y columnas */ 
+    padding: 25px 40px 40px 40px; /* relleno interior (separación entre contenido y borde) */ 
+    max-width: 1400px; /* ancho máximo */ 
+    margin: 0 auto; /* margen vertical cero y horizontal automático, centra un bloque con ancho limitado */ 
 }
 
-.item_galeria {
-    background-color: #7B2C08;
-    color: #F8BD3D;
-    border-radius: 12px;
-    text-align: center;
+.item_galeria { /* Selecciona .item_galeria */ 
+    background-color: #7B2C08; /* color de fondo */ 
+    color: #F8BD3D; /* color del texto e iconos que heredan el color */ 
+    border-radius: 12px; /* redondea las esquinas */ 
+    text-align: center; /* alineación horizontal del texto y contenido en línea */ 
 }
 
-.item_galeria img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    background-color: #ffffff;
-    border-top-left-radius: 12px;
-    border-top-right-radius: 12px;
-    border-bottom-left-radius: 0;
-    border-bottom-right-radius: 0;
+.item_galeria img { /* Selecciona .item_galeria img */ 
+    width: 100%; /* ancho del elemento */ 
+    height: 220px; /* altura del elemento */ 
+    object-fit: cover; /* rellena la caja sin deformar la imagen, recortando si hace falta */ 
+    background-color: #ffffff; /* color de fondo */ 
+    border-top-left-radius: 12px; /* define el borde o redondeo de la zona indicada */ 
+    border-top-right-radius: 12px; /* define el borde o redondeo de la zona indicada */ 
+    border-bottom-left-radius: 0; /* define el borde o redondeo de la zona indicada */ 
+    border-bottom-right-radius: 0; /* define el borde o redondeo de la zona indicada */ 
 }
 
-.item_galeria p {
-    font-size: 17px;
-    margin: 14px 0 6px 0;
-    color: #F8BD3D;
-    height: 40px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.item_galeria p { /* Selecciona .item_galeria p */ 
+    font-size: 17px; /* tamaño del texto */ 
+    margin: 14px 0 6px 0; /* margen exterior (separación respecto a otros elementos) */ 
+    color: #F8BD3D; /* color del texto e iconos que heredan el color */ 
+    height: 40px; /* altura del elemento */ 
+    display: flex; /* activa Flexbox para distribuir los hijos */ 
+    align-items: center; /* alinea los hijos en el eje transversal de Flexbox o vertical de Grid */ 
+    justify-content: center; /* distribuye el espacio en el eje principal de Flexbox o eje horizontal de Grid */ 
 }
 
-.item_galeria_detalles {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 8px 16px 16px 16px;
+.item_galeria_detalles { /* Selecciona .item_galeria_detalles */ 
+    display: flex; /* activa Flexbox para distribuir los hijos */ 
+    justify-content: space-between; /* reparte espacio entre hijos, sin espacio extra en los extremos */ 
+    align-items: center; /* alinea los hijos en el eje transversal de Flexbox o vertical de Grid */ 
+    padding: 8px 16px 16px 16px; /* relleno interior (separación entre contenido y borde) */ 
 }
 
-.item_galeria_detalles button {
-    background-color: #F8BD3D;
-    color: #7B2C08;
-    border: none;
-    padding: 9px 22px;
-    border-radius: 18px;
-    font-weight: bold;
-    font-family: 'Berkshire Swash', cursive;
-    font-size: 15px;
+.item_galeria_detalles button { /* Selecciona .item_galeria_detalles button */ 
+    background-color: #F8BD3D; /* color de fondo */ 
+    color: #7B2C08; /* color del texto e iconos que heredan el color */ 
+    border: none; /* grosor, estilo y color del borde */ 
+    padding: 9px 22px; /* relleno interior (separación entre contenido y borde) */ 
+    border-radius: 18px; /* redondea las esquinas */ 
+    font-weight: bold; /* pone la letra en negrita */ 
+    font-family: 'Berkshire Swash', cursive; /* familia tipográfica y fuentes alternativas */ 
+    font-size: 15px; /* tamaño del texto */ 
 }
 
-.item_galeria_detalles button:hover {
-    background-color: #ffffff;
+.item_galeria_detalles button:hover { /* Selecciona .item_galeria_detalles button:hover — al pasar el ratón */ 
+    background-color: #ffffff; /* color de fondo */ 
 }
 
-.icono_corazon {
-    color: #F8BD3D;
+.icono_corazon { /* Selecciona .icono_corazon */ 
+    color: #F8BD3D; /* color del texto e iconos que heredan el color */ 
 }
